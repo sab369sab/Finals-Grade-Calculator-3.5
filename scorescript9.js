@@ -1,0 +1,1 @@
+window.alert("NOTE : I Love Shawarma !");

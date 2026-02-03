@@ -1,0 +1,70 @@
+header{
+  text-align: center;
+  font-size: 150%;
+  background-color: #C38154 ;
+  color: #633428 ;
+  margin: -1.65%;
+  height: 15%;
+}
+
+body{
+  background: linear-gradient(#FFC26F,#F9E0BB);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+footer{
+  background-image: url("img/4chan_space_real.jpg");
+  color: antiquewhite;
+  height: 35px;
+  margin-top: 5%;
+  margin-bottom: -1.65%;
+  margin-left: -1%;
+  margin-right: -1%;
+  padding-top: 0.01%;
+}
+
+nav{
+  padding: 15px;
+  text-align: center;
+}
+
+nav a{
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  transition: color 0.3s;
+}
+
+nav a:hover{
+  color: #ff9800;
+}
+
+#title1{
+  color: #461e14;
+  text-decoration:wavy;
+}
+
+#a1{ background-color: #4d2c24; padding: 19px; border-radius: 12px; display: block; margin: 10px auto; max-width: 400px; }
+#a2{ background-color: #4d2c24; padding: 18px; border-radius: 12px; display: block; margin: 10px auto; max-width: 400px; }
+#a3{ background-color: #633428; padding: 17px; border-radius: 12px; display: block; margin: 10px auto; max-width: 400px; }
+#a4{ background-color: #633428; padding: 16px; border-radius: 12px; display: block; margin: 10px auto; max-width: 400px; }
+#a5{ background-color: #7e3726; padding: 15px; border-radius: 12px; display: block; margin: 10px auto; max-width: 400px; }
+#a6{ background-color: #7e3726; padding: 14px; border-radius: 12px; display: block; margin: 10px auto; max-width: 400px; }
+#a7{ background-color: #88240a; padding: 13px; border-radius: 12px; display: block; margin: 10px auto; max-width: 400px; }
+#a8{ background-color: #88240a; padding: 12px; border-radius: 12px; display: block; margin: 10px auto; max-width: 400px; }
+#a9{ background-color: #b32907; padding: 11px; border-radius: 12px; display: block; margin: 10px auto; max-width: 400px; }
+
+/* 📱 Responsive fix for phones */
+@media (max-width: 600px) {
+  nav a {
+    font-size: 16px;
+    padding: 12px;
+    width: 85%;       /* shrink to fit screen */
+  }
+}
+
